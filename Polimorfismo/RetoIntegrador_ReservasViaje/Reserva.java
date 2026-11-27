@@ -1,6 +1,8 @@
+package Polimorfismo.RetoIntegrador_ReservasViaje;
+
 public class Reserva {
-    private String codigo;
-    private String cliente;
+    private final String codigo;
+    private final String cliente;
 
     public Reserva(String codigo, String cliente) {
         this.codigo = codigo;

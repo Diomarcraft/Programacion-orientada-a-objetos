@@ -1,5 +1,7 @@
+package Polimorfismo.Ejercicio4_Nomina;
+
 public class EmpleadoTiempoCompleto extends Empleado {
-    private double salarioMensual;
+    private final double salarioMensual;
 
     public EmpleadoTiempoCompleto(String nombre, double salario) {
         super(nombre);

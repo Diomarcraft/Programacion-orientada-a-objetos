@@ -1,3 +1,5 @@
+package Polimorfismo.Ejercicio1_CoroAnimales;
+
 public class Animal {
     protected String nombre;
 

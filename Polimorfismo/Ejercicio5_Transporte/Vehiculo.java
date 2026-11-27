@@ -1,3 +1,5 @@
+package Polimorfismo.Ejercicio5_Transporte;
+
 public class Vehiculo {
     protected String placa;
 

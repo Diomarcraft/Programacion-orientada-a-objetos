@@ -1,3 +1,5 @@
+package Polimorfismo.Ejercicio1_CoroAnimales;
+
 public class Loro extends Animal {
     public Loro(String nombre) { super(nombre); }
 

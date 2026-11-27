@@ -1,3 +1,5 @@
+package Polimorfismo.Ejercicio5_Transporte;
+
 public class Bicicleta extends Vehiculo {
     public Bicicleta(String placa) { super(placa); }
 

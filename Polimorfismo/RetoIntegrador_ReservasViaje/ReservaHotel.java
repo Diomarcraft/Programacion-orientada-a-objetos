@@ -1,7 +1,9 @@
+package Polimorfismo.RetoIntegrador_ReservasViaje;
+
 public class ReservaHotel extends Reserva {
-    private String hotel;
-    private int noches;
-    private double precioPorNoche;
+    private final String hotel;
+    private final int noches;
+    private final double precioPorNoche;
 
     public ReservaHotel(String codigo, String cliente, String hotel,
                         int noches, double precioPorNoche) {

@@ -1,6 +1,8 @@
+package Polimorfismo.Ejercicio4_Nomina;
+
 public class EmpleadoFreelance extends Empleado {
-    private int proyectos;
-    private double pagoPorProyecto;
+    private final int proyectos;
+    private final double pagoPorProyecto;
 
     public EmpleadoFreelance(String nombre, int proyectos, double pago) {
         super(nombre);

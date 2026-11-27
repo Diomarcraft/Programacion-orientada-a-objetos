@@ -1,6 +1,8 @@
+package Abstraccion.Ejercicio1_Figuras;
+
 public class Triangulo extends Figura {
-    private double base;
-    private double altura;
+    private final double base;
+    private final double altura;
 
     public Triangulo(double base, double altura) {
         super("Triangulo");

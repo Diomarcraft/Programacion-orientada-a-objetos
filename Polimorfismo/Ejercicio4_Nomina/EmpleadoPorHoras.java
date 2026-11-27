@@ -1,6 +1,8 @@
+package Polimorfismo.Ejercicio4_Nomina;
+
 public class EmpleadoPorHoras extends Empleado {
-    private int horasTrabajadas;
-    private double tarifaPorHora;
+    private final int horasTrabajadas;
+    private final double tarifaPorHora;
 
     public EmpleadoPorHoras(String nombre, int horasTrabajadas, double tarifaPorHora) {
         super(nombre);

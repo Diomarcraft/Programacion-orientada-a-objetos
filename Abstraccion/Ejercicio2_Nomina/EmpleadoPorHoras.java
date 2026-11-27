@@ -1,6 +1,8 @@
+package Abstraccion.Ejercicio2_Nomina;
+
 public class EmpleadoPorHoras extends Empleado {
-    private int horasTrabajadas;
-    private double tarifaPorHora;
+    private final int horasTrabajadas;
+    private final double tarifaPorHora;
 
     public EmpleadoPorHoras(String nombre, String documento, int horasTrabajadas,
                             double tarifaPorHora) {

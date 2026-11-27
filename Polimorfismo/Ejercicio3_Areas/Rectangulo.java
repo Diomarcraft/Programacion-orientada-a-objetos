@@ -1,5 +1,7 @@
+package Polimorfismo.Ejercicio3_Areas;
+
 public class Rectangulo extends Figura {
-    private double ancho, alto;
+    private final double ancho, alto;
 
     public Rectangulo(double ancho, double alto) {
         this.ancho = ancho;

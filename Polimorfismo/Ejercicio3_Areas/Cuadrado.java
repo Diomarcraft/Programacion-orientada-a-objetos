@@ -1,5 +1,7 @@
+package Polimorfismo.Ejercicio3_Areas;
+
 public class Cuadrado extends Figura {
-    private double lado;
+    private final double lado;
 
     public Cuadrado(double lado) {
         this.lado = lado;

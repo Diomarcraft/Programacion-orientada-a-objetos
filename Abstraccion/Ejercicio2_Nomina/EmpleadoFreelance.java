@@ -1,6 +1,8 @@
+package Abstraccion.Ejercicio2_Nomina;
+
 public class EmpleadoFreelance extends Empleado {
-    private int proyectosTerminados;
-    private double pagoPorProyecto;
+    private final int proyectosTerminados;
+    private final double pagoPorProyecto;
 
     public EmpleadoFreelance(String nombre, String documento, int proyectosTerminados,
                              double pagoPorProyecto) {

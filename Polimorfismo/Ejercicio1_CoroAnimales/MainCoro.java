@@ -1,3 +1,5 @@
+package Polimorfismo.Ejercicio1_CoroAnimales;
+
 public class MainCoro {
     public static void main(String[] args) {
         // POLIMORFISMO: arreglo del tipo padre con objetos hijos

@@ -1,7 +1,9 @@
+package Polimorfismo.RetoIntegrador_ReservasViaje;
+
 public class ReservaBusIntermunicipal extends Reserva {
-    private String origen;
-    private String destino;
-    private double precioFijo;
+    private final String origen;
+    private final String destino;
+    private final double precioFijo;
 
     public ReservaBusIntermunicipal(String codigo, String cliente, String origen,
                                     String destino, double precioFijo) {

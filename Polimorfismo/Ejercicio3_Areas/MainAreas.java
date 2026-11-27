@@ -1,3 +1,5 @@
+package Polimorfismo.Ejercicio3_Areas;
+
 public class MainAreas {
     public static void main(String[] args) {
         Figura[] figuras = {

@@ -1,5 +1,7 @@
+package Polimorfismo.Ejercicio3_Areas;
+
 public class Circulo extends Figura {
-    private double radio;
+    private final double radio;
 
     public Circulo(double radio) {
         this.radio = radio;
